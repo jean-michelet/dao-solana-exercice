@@ -1,0 +1,21 @@
+{
+  "license": "ISC",
+  "scripts": {
+    "localnet": "anchor localnet",
+    "build": "anchor build",
+    "deploy": "anchor deploy",
+    "test": "env $(cat .env.test | xargs) tsx --test tests/**/*.spec.ts",
+    "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
+    "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.1"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.0",
+    "prettier": "^2.6.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "@types/node": "^24.10.0"
+  }
+}
